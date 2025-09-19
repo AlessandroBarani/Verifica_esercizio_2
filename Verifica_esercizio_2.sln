@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Verifica_esercizio_2", "Verifica_esercizio_2\Verifica_esercizio_2.csproj", "{6FEAF0A2-5FCC-4853-A294-94C8BC8D45DD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6FEAF0A2-5FCC-4853-A294-94C8BC8D45DD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6FEAF0A2-5FCC-4853-A294-94C8BC8D45DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6FEAF0A2-5FCC-4853-A294-94C8BC8D45DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6FEAF0A2-5FCC-4853-A294-94C8BC8D45DD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BF88857F-127B-412B-BECC-48E77048A5F3}
+	EndGlobalSection
+EndGlobal
